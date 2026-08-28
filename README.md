@@ -113,14 +113,14 @@ STANDARD IMG SIZES
 <a href="https://courses.opencv.org/certificates/e4a99e10384748ccab82fda175f49547" target="_blank">
   <img src="https://github.com/TizianoMontenegro/CERTIFICATES/blob/main/PyTorch%20Bootcamp%20Certificate_OpenCV.png" title="PyTorch OpenCV Course" alt="PyTorch OpenCV Course" width="390"/>&nbsp;
 </a>
-<a href="https://cs50.harvard.edu/certificates/3220de14-7c28-47be-b2f7-298b73d874ca" target="_blank">
-  <img src="https://certificates.cs50.io/3220de14-7c28-47be-b2f7-298b73d874ca.png?size=letter" title="Cybersecurity Harvard Course" alt="Cybersecurity Harvard Course" width="390"/>&nbsp;
-</a>
 <a href="https://learn.nvidia.com/certificates?id=0gIMbyFdTiSiOSJ8wEloZA#" target="_blank">
   <img src="https://github.com/TizianoMontenegro/CERTIFICATES/blob/main/Building%20RAG%20Agents%20with%20LLMs.png" title="Building RAG Agents with LLMs NVIDIA Course" alt="Building RAG Agents with LLMs NVIDIA Course" width="390"/>&nbsp;
 </a>
 <a href="https://cs50.harvard.edu/certificates/e7bf8cba-c7d7-4a4f-bc87-a87c23cda397" target="_blank">
   <img src="https://cs50.harvard.edu/certificates/e7bf8cba-c7d7-4a4f-bc87-a87c23cda397.png?size=letter" title="Artificial Intelligence Harvard Course" alt="Artificial Intelligence Harvard Course" width="390"/>&nbsp;
+</a>
+<a href="https://www.credly.com/badges/de78a617-6fd4-4806-91f4-c586ed947ab4/public_url" target="_blank">
+  <img src="https://github.com/TizianoMontenegro/CERTIFICATES/blob/main/NetworkTechnicianCareerPathUpdate20260827-20-u9a9ip.png" title="Network Technician Career Path Cisco Course" alt="Network Technician Career Path Cisco Course" width="390"/>&nbsp;
 </a>
 
 
@@ -130,6 +130,9 @@ STANDARD IMG SIZES
 </a> 
 -->
  
+<a href="https://cs50.harvard.edu/certificates/3220de14-7c28-47be-b2f7-298b73d874ca" target="_blank">
+  <img src="https://certificates.cs50.io/3220de14-7c28-47be-b2f7-298b73d874ca.png?size=letter" title="Cybersecurity Harvard Course" alt="Cybersecurity Harvard Course" width="257"/>&nbsp;
+</a>
 <a href="https://www.credly.com/badges/831d815c-8c93-4ee4-a46d-2a0b280afcc4/public_url" target="_blank">
   <img src="https://github.com/TizianoMontenegro/CERTIFICATES/blob/main/NetworkSupportandSecurityUpdate20260817-21-f1qpxd.png" title="Network Support and Security Cisco Course" alt="Network Support and Security Cisco Course" width="257"/>&nbsp;
 </a>
