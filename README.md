@@ -38,27 +38,28 @@ __/\\\\\\\\\\\\\\\______________________________________________________________
 ## Keep Learning
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=)
 -->
+## I use the following techs for my works & projects
 
-## Artificial Intelligence
+### Artificial Intelligence
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=langchain,pytorch,mcp,scikitlearn,opencv,gradio)
 
-## Python Backend
+### Python Backend
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=python,postgresql,fastapi,django,djangorestframework,sqlite,jwt)
 
-## TypeScript Frontend and Web
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=typescript,javascript,html,css,react,tanstack,tailwindcss,gsap)
+### TypeScript Frontend and Web
+![My Skills](https://go-skill-icons.vercel.app/api/icons?i=typescript,javascript,html,css,react,tanstack,astro,nextjs,tailwindcss,gsap)
 <!--
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=angular,tailwindcss,astro)
 -->
 
-## Development Env
+### Development Env
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=claude,warp,ollama,cursor,docker,git,bun,vite,biome,jupyter,anaconda)
 <!--
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=claude,cursor,warp,git,github,bun,vite,jupyter,vscode,anaconda,debian,windows)
 ## AIs I usually use
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=claude,chatgpt,deepseek)
 -->
-## Offimatic
+### Offimatic
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=excel,word,powerpoint,capcut)
 
 
