@@ -130,7 +130,11 @@ STANDARD IMG SIZES
   <img src="" title=" Cisco Course" alt=" Cisco Course" width="257"/>&nbsp;
 </a> 
 -->
- 
+
+
+<a href="https://www.credly.com/badges/8e0b534c-8c39-4d8d-9e53-acd7b0d80faf/public_url" target="_blank">
+  <img src="https://github.com/TizianoMontenegro/CERTIFICATES/blob/main/retrieval-augmented-generation-for-enhanced-ai-outp.png" title="Retrieval-Augmented Generation for Enhanced AI Outputs IBM Course" alt="Retrieval-Augmented Generation for Enhanced AI Outputs IBM Course" width="200"/>&nbsp;
+</a> 
 <a href="https://cs50.harvard.edu/certificates/3220de14-7c28-47be-b2f7-298b73d874ca" target="_blank">
   <img src="https://certificates.cs50.io/3220de14-7c28-47be-b2f7-298b73d874ca.png?size=letter" title="Cybersecurity Harvard Course" alt="Cybersecurity Harvard Course" width="257"/>&nbsp;
 </a>
